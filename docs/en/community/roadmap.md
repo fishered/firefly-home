@@ -7,9 +7,9 @@ description: Firefly evolution direction.
 
 Firefly evolves around one principle: stabilize core scheduling semantics first, then add platform capabilities through independent modules.
 
-## Current release: v1.2.2
+## Current release: v1.2.3
 
-Setup and operations diagnosis were released on November 23, 2026. The release provides readiness checks, a four-step job wizard, an action center, an execution timeline, and version-checked job edits.
+v1.2.3 prevents action-center omissions caused by another view's filters and shows controls by user role. v1.2.2 introduced readiness checks, a four-step job wizard, an action center, an execution timeline, and version-checked job edits.
 
 ## Near Term
 
