@@ -22,7 +22,7 @@ import { withBase } from 'vitepress';
     <div class="ff-actions">
       <a class="ff-button primary" :href="withBase('/guide/quick-start')">快速开始</a>
       <a class="ff-button secondary" :href="withBase('/features/')">查看技术组件</a>
-      <a class="ff-button secondary" href="https://central.sonatype.com/artifact/io.github.fishered/firefly-spring-boot-starter/1.2.3">Maven Central</a>
+      <a class="ff-button secondary" href="https://central.sonatype.com/artifact/io.github.fishered/firefly-spring-boot-starter/1.2.4">Maven Central</a>
       <a class="ff-button ghost" href="https://github.com/fishered/Firefly">GitHub</a>
     </div>
   </div>
@@ -35,10 +35,10 @@ import { withBase } from 'vitepress';
 </section>
 
 <section class="ff-section">
-  <p class="ff-kicker">v1.2.3 待处理中心与角色界面修复</p>
+  <p class="ff-kicker">v1.2.4 待处理中心逐页追查</p>
   <h2>从接入到排障，沿任务路径完成工作</h2>
   <p class="ff-section-lead">
-    首次接入向导、四步任务创建、待处理中心和执行诊断时间线，让常见操作连成一条可追踪的路径。待处理中心现在独立读取数据并提示覆盖缺口，界面按角色展示可用操作。
+    首次接入向导、四步任务创建、待处理中心和执行诊断时间线，让常见操作连成一条可追踪的路径。待处理中心可继续读取更早的执行失败、派发死信、补数异常和失败事件。
   </p>
   <div class="ff-grid">
     <div class="ff-card accent-coral">
@@ -58,7 +58,7 @@ import { withBase } from 'vitepress';
     </div>
   </div>
   <div class="ff-actions">
-    <a class="ff-button primary" :href="withBase('/releases/v1.2.3')">查看 v1.2.3 Release Note</a>
+    <a class="ff-button primary" :href="withBase('/releases/v1.2.4')">查看 v1.2.4 Release Note</a>
     <a class="ff-button secondary" :href="withBase('/guide/operations-journey')">阅读接入与诊断指南</a>
   </div>
 </section>

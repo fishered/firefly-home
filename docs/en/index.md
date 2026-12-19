@@ -22,7 +22,7 @@ import { withBase } from 'vitepress';
     <div class="ff-actions">
       <a class="ff-button primary" :href="withBase('/en/guide/quick-start')">Quick Start</a>
       <a class="ff-button secondary" :href="withBase('/en/features/')">Technical Components</a>
-      <a class="ff-button secondary" href="https://central.sonatype.com/artifact/io.github.fishered/firefly-spring-boot-starter/1.2.3">Maven Central</a>
+      <a class="ff-button secondary" href="https://central.sonatype.com/artifact/io.github.fishered/firefly-spring-boot-starter/1.2.4">Maven Central</a>
       <a class="ff-button ghost" href="https://github.com/fishered/Firefly">GitHub</a>
     </div>
   </div>
@@ -35,10 +35,10 @@ import { withBase } from 'vitepress';
 </section>
 
 <section class="ff-section">
-  <p class="ff-kicker">v1.2.3 action center and role controls</p>
+  <p class="ff-kicker">v1.2.4 action center pagination</p>
   <h2>Follow the task from setup to diagnosis</h2>
   <p class="ff-section-lead">
-    Setup guidance, four-step job creation, an action center, and execution timelines connect the common operator workflow. The action center now reads independently and marks coverage gaps; controls reflect the signed-in role.
+    Setup guidance, four-step job creation, an action center, and execution timelines connect the common operator workflow. The action center can now load older executions, dead dispatches, backfills, and failed events independently.
   </p>
   <div class="ff-grid">
     <div class="ff-card accent-coral">
@@ -58,7 +58,7 @@ import { withBase } from 'vitepress';
     </div>
   </div>
   <div class="ff-actions">
-    <a class="ff-button primary" :href="withBase('/en/releases/v1.2.3')">Read the v1.2.3 Release Notes</a>
+    <a class="ff-button primary" :href="withBase('/en/releases/v1.2.4')">Read the v1.2.4 Release Notes</a>
     <a class="ff-button secondary" :href="withBase('/en/guide/operations-journey')">Read Setup and Diagnosis</a>
   </div>
 </section>

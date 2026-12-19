@@ -108,6 +108,8 @@ Example:
 | `POST` | `/api/outbox/{outboxId}/requeue` | Requeue dead dispatch |
 | `POST` | `/api/outbox/batch-requeue` | Batch requeue |
 
+`GET /api/triggers/failed?limit=100` returns `failedTriggers`, `nextCursor`, and `hasMore`. The `limit` range is 1–500. When `hasMore` is true, pass the opaque `nextCursor` as the next request's `cursor` parameter. Results are ordered by received time and unique idempotency key descending. The list can change while paging; it is not a consistent snapshot.
+
 ## Nodes
 
 | Method | Path | Description |
