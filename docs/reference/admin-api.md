@@ -129,6 +129,8 @@ AdminHttpResponder          统一 JSON 与错误响应
 | `POST` | `/api/outbox/{outboxId}/requeue` | 重放死信派发 |
 | `POST` | `/api/outbox/batch-requeue` | 批量重放 |
 
+`GET /api/triggers/failed?limit=100` 返回 `failedTriggers`、`nextCursor` 和 `hasMore`。`limit` 取值为 1–500；有下一页时，将返回的不透明 `nextCursor` 作为 `cursor` 参数再次请求。结果按接收时间和唯一幂等键倒序排列。列表会随运行变化，跨页读取不提供一致性快照。
+
 ## 节点
 
 | 方法 | 路径 | 说明 |

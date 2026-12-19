@@ -9,6 +9,7 @@ This page summarizes published Firefly versions. Each version records only the s
 
 | Version | Release date | Features in this version |
 |---|---|---|
+| [v1.2.4](./v1.2.4.md) | December 18, 2026 | Action-center pagination by source and stable failed-event cursors |
 | [v1.2.3](./v1.2.3.md) | December 16, 2026 | Independent action-center data and coverage warnings, role-aware controls |
 | [v1.2.2](./v1.2.2.md) | November 23, 2026 | Setup guidance, progressive job creation, an action center, execution diagnosis, and version-checked job edits |
 | [v1.2.1](./v1.2.1.md) | November 7, 2026 | Side-effect-free quota dry runs, capacity baselines, deterministic recommendations, quality labels, an Admin preview/apply workflow, and bounded risk exports |

@@ -23,4 +23,4 @@ Execution details read `GET /api/executions/{id}/timeline` and arrange trigger, 
 
 Preview job and tenant changes before applying them. Editing the form invalidates its preview, and request errors preserve input. Both use server-side `expectedVersion` compare-and-set and return 409 on conflict. Scheduling also advances a job's version. After a conflict, the edit dialog retains the input, fetches the latest job version, and requires another review and preview before applying.
 
-The Action center aggregates current paginated data. It is not a complete historical alert index.
+The Action center first loads the newest page from each source. Use “Load more” to inspect older executions, dead dispatches, backfills, or failed events independently. Loaded items remain visible if a later request fails, and the source is marked unknown. Records can change while paging, so the result is not a consistent snapshot. Use the Admin API or the corresponding paginated views for a full audit.
