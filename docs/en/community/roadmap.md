@@ -7,15 +7,15 @@ description: Firefly evolution direction.
 
 Firefly evolves around one principle: stabilize core scheduling semantics first, then add platform capabilities through independent modules.
 
-## Current release: v1.2.4
+## Current release: v1.2.5
 
-v1.2.4 lets the action center page through older incidents by source, including failed events with a stable cursor. v1.2.3 prevents omissions caused by another view's filters and shows controls by user role. v1.2.2 introduced readiness checks, a four-step job wizard, an action center, an execution timeline, and version-checked job edits.
+v1.2.5 persists key quota admission and Outbox events, adds them to Execution timelines, and provides redacted diagnostic exports. Publication also requires measured onboarding, job creation, and incident diagnosis in a fresh environment. v1.2.4 added source-by-source action-center pagination and stable failed-event cursors.
 
 ## Near Term
 
 - Improve Admin API request and response examples
 - Add more Spring Boot Starter examples
-- Extend the action center to complete alert queries and precise event timestamps
+- Decide whether cross-source alert queries are needed from field incident-diagnosis records
 - Expand Prometheus alert templates
 - Add compatibility tests for external plugins
 - Expand capacity-report operating examples and real PostgreSQL/MySQL performance baselines
