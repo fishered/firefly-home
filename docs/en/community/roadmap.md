@@ -9,7 +9,7 @@ Firefly evolves around one principle: stabilize core scheduling semantics first,
 
 ## Current release: v1.2.5
 
-v1.2.5 persists key quota admission and Outbox events, adds them to Execution timelines, and provides redacted diagnostic exports. Publication also requires measured onboarding, job creation, and incident diagnosis in a fresh environment. v1.2.4 added source-by-source action-center pagination and stable failed-event cursors.
+v1.2.5 persists key quota admission and Outbox events, adds them to Execution timelines, and provides redacted diagnostic exports. Human timing for onboarding, job creation, and incident diagnosis in a fresh environment remains open; the measured results will guide workflow changes. v1.2.4 added source-by-source action-center pagination and stable failed-event cursors.
 
 ## Near Term
 

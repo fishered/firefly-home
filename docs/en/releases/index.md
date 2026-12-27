@@ -9,6 +9,7 @@ This page summarizes published Firefly versions. Each version records only the s
 
 | Version | Release date | Features in this version |
 |---|---|---|
+| [v1.2.5](./v1.2.5.md) | December 24, 2026 | Durable admission and Outbox diagnostics, redacted bundles, two-database container checks; field timing pending |
 | [v1.2.4](./v1.2.4.md) | December 18, 2026 | Action-center pagination by source and stable failed-event cursors |
 | [v1.2.3](./v1.2.3.md) | December 16, 2026 | Independent action-center data and coverage warnings, role-aware controls |
 | [v1.2.2](./v1.2.2.md) | November 23, 2026 | Setup guidance, progressive job creation, an action center, execution diagnosis, and version-checked job edits |
