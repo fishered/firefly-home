@@ -22,7 +22,7 @@ import { withBase } from 'vitepress';
     <div class="ff-actions">
       <a class="ff-button primary" :href="withBase('/guide/quick-start')">快速开始</a>
       <a class="ff-button secondary" :href="withBase('/features/')">查看技术组件</a>
-      <a class="ff-button secondary" href="https://central.sonatype.com/artifact/io.github.fishered/firefly-spring-boot-starter/1.2.5">Maven Central</a>
+      <a class="ff-button secondary" href="https://central.sonatype.com/artifact/io.github.fishered/firefly-spring-boot-starter/1.2.6">Maven Central</a>
       <a class="ff-button ghost" href="https://github.com/fishered/Firefly">GitHub</a>
     </div>
   </div>
@@ -35,10 +35,10 @@ import { withBase } from 'vitepress';
 </section>
 
 <section class="ff-section">
-  <p class="ff-kicker">v1.2.5 可信诊断与运维验收</p>
+  <p class="ff-kicker">v1.2.6 MySQL 派发修复</p>
   <h2>从接入到排障，沿任务路径完成工作</h2>
   <p class="ff-section-lead">
-    配额准入与 Outbox 关键事件现在留下可重启追查的时间和结果。执行时间线保留缺失事件的未观测标记，诊断包可脱敏导出。
+    全新 MySQL 部署的远程派发问题已修复，并通过双数据库容器远程执行验证。配额准入与 Outbox 事件仍可重启追查；人工操作计时尚待真实参与者完成。
   </p>
   <div class="ff-grid">
     <div class="ff-card accent-coral">
@@ -58,7 +58,7 @@ import { withBase } from 'vitepress';
     </div>
   </div>
   <div class="ff-actions">
-    <a class="ff-button primary" :href="withBase('/releases/v1.2.5')">查看 v1.2.5 Release Note</a>
+    <a class="ff-button primary" :href="withBase('/releases/v1.2.6')">查看 v1.2.6 Release Note</a>
     <a class="ff-button secondary" :href="withBase('/guide/operations-journey')">阅读接入与诊断指南</a>
   </div>
 </section>
