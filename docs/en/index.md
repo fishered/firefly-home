@@ -22,7 +22,7 @@ import { withBase } from 'vitepress';
     <div class="ff-actions">
       <a class="ff-button primary" :href="withBase('/en/guide/quick-start')">Quick Start</a>
       <a class="ff-button secondary" :href="withBase('/en/features/')">Technical Components</a>
-      <a class="ff-button secondary" href="https://central.sonatype.com/artifact/io.github.fishered/firefly-spring-boot-starter/1.2.5">Maven Central</a>
+      <a class="ff-button secondary" href="https://central.sonatype.com/artifact/io.github.fishered/firefly-spring-boot-starter/1.2.6">Maven Central</a>
       <a class="ff-button ghost" href="https://github.com/fishered/Firefly">GitHub</a>
     </div>
   </div>
@@ -35,10 +35,10 @@ import { withBase } from 'vitepress';
 </section>
 
 <section class="ff-section">
-  <p class="ff-kicker">v1.2.5 durable diagnosis and operational acceptance</p>
+  <p class="ff-kicker">v1.2.6 MySQL dispatch fix</p>
   <h2>Follow the task from setup to diagnosis</h2>
   <p class="ff-section-lead">
-    Quota admission and Outbox transitions now retain times and outcomes across restarts. Execution timelines keep missing events marked unobserved, and operators can export a redacted diagnostic bundle.
+    Fresh MySQL deployments can dispatch remote work, verified with real executor runs in both database containers. Admission and Outbox events remain traceable across restarts; human task timing is still pending.
   </p>
   <div class="ff-grid">
     <div class="ff-card accent-coral">
@@ -58,7 +58,7 @@ import { withBase } from 'vitepress';
     </div>
   </div>
   <div class="ff-actions">
-    <a class="ff-button primary" :href="withBase('/en/releases/v1.2.5')">Read the v1.2.5 Release Notes</a>
+    <a class="ff-button primary" :href="withBase('/en/releases/v1.2.6')">Read the v1.2.6 Release Notes</a>
     <a class="ff-button secondary" :href="withBase('/en/guide/operations-journey')">Read Setup and Diagnosis</a>
   </div>
 </section>
